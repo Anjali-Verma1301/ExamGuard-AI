@@ -1,0 +1,10 @@
+student_pair,question_id,similarity_score,review_flag
+S001-S002,Q1,1.0,True
+S001-S003,Q1,0.0704,False
+S001-S004,Q1,0.1668,False
+S002-S003,Q1,0.0704,False
+S002-S004,Q1,0.1668,False
+S003-S004,Q1,0.0815,False
+S001-S002,Q2,0.8577,True
+S001-S003,Q2,0.2793,False
+S002-S003,Q2,0.2395,False

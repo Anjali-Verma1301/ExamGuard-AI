@@ -1,0 +1,8 @@
+student_id,question_id,answer
+S001,Q1,Machine learning is a branch of artificial intelligence.
+S002,Q1,Machine learning is a branch of artificial intelligence.
+S003,Q1,Database management system is used to store and manage data.
+S004,Q1,Artificial intelligence enables machines to perform intelligent tasks.
+S001,Q2,Python is a high level programming language.
+S002,Q2,Python is a popular high level programming language.
+S003,Q2,Java is an object oriented programming language.
