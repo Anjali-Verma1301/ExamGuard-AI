@@ -11,7 +11,7 @@ from preprocess import preprocess_answers
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 
-INPUT_FILE = BASE_DIR / "datasets" / "answer_similarity" / "student_answers.csv"
+INPUT_FILE = BASE_DIR / "datasets" / "answer_similarity" / "asag_processed.csv"
 
 OUTPUT_FILE = (
     BASE_DIR / "modules" / "answer_similarity"
